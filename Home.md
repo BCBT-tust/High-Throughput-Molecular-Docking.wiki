@@ -3,13 +3,13 @@
 
 ## 目录
 1. [[分子对接概述](https://github.com/BCBT-tust/High-Throughput-Molecular-Docking/wiki/Home/_edit#%E5%88%86%E5%AD%90%E5%AF%B9%E6%8E%A5%E6%A6%82%E8%BF%B0)](#1-分子对接概述)
-2. [[高通量分子对接工作站介绍]](#2-高通量分子对接工作站介绍)
-3. [[工作流程概览]](#3-工作流程概览)
-4. [[环境配置]](#4-环境配置)
-5. [[分子结构准备]](#5-分子结构准备)
-6. [[对接参数配置]](#6-对接参数配置)
-7. [[批量对接运行]](#7-批量对接运行)
-8. [[常见问题解答]](#8-常见问题解答)
+2. [[高通量分子对接工作站介绍](https://github.com/BCBT-tust/High-Throughput-Molecular-Docking/wiki/Home/_edit#2-%E9%AB%98%E9%80%9A%E9%87%8F%E5%88%86%E5%AD%90%E5%AF%B9%E6%8E%A5%E5%B7%A5%E4%BD%9C%E7%AB%99%E4%BB%8B%E7%BB%8D)](#2-高通量分子对接工作站介绍)
+3. [[工作流程概览](https://github.com/BCBT-tust/High-Throughput-Molecular-Docking/wiki/Home/_edit#3-%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B%E6%A6%82%E8%A7%88)](#3-工作流程概览)
+4. [[环境配置](https://github.com/BCBT-tust/High-Throughput-Molecular-Docking/wiki/Home/_edit#4-%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)](#4-环境配置)
+5. [[分子结构准备](https://github.com/BCBT-tust/High-Throughput-Molecular-Docking/wiki/Home/_edit#5-%E5%88%86%E5%AD%90%E7%BB%93%E6%9E%84%E5%87%86%E5%A4%87)](#5-分子结构准备)
+6. [[对接参数配置](https://github.com/BCBT-tust/High-Throughput-Molecular-Docking/wiki/Home/_edit#6-%E5%AF%B9%E6%8E%A5%E5%8F%82%E6%95%B0%E9%85%8D%E7%BD%AE)](#6-对接参数配置)
+7. [[批量对接运行](https://github.com/BCBT-tust/High-Throughput-Molecular-Docking/wiki/Home/_edit#7-%E6%89%B9%E9%87%8F%E5%AF%B9%E6%8E%A5%E8%BF%90%E8%A1%8C)](#7-批量对接运行)
+8. [[常见问题解答](https://github.com/BCBT-tust/High-Throughput-Molecular-Docking/wiki/Home/_edit#7-%E6%89%B9%E9%87%8F%E5%AF%B9%E6%8E%A5%E8%BF%90%E8%A1%8C)](#8-常见问题解答)
 
 ## 分子对接概述
 
