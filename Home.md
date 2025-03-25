@@ -1,7 +1,7 @@
 # 🧪 分子对接基础教程 
 **天津科技大学生物催化与生物转化研究室**  
 
-[![Open in Colab](https://colab.research.google.com/drive/1Xl7yiv7bxn4sN7SOX1X7HntDvP9g-54Y?usp=sharing)](中文版)  
+[Open in Colab](https://colab.research.google.com/drive/1Xl7yiv7bxn4sN7SOX1X7HntDvP9g-54Y?usp=sharing)](中文版)  
 [📥 示例文件下载](示例文件链接) | [📹 视频教程](视频链接) | [❓ 提交问题](问题反馈链接)
 
 ---
