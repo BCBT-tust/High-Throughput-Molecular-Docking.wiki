@@ -1,4 +1,3 @@
-Welcome to the High-Throughput-Molecular-Docking wiki!
 # 分子对接基础教程
 **天津科技大学生物催化与生物转化研究室**
 
