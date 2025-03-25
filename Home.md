@@ -1,7 +1,7 @@
 # 🧪 分子对接基础教程 
 **天津科技大学生物催化与生物转化研究室**  
 
-[Open in Colab](https://colab.research.google.com/drive/1Xl7yiv7bxn4sN7SOX1X7HntDvP9g-54Y?usp=sharing)](中文版)  
+[Open in Colab](https://colab.research.google.com/drive/1Xl7yiv7bxn4sN7SOX1X7HntDvP9g-54Y?usp=sharing)(中文版)  
 [📥 示例文件下载](示例文件链接) | [📹 视频教程](视频链接) | [❓ 提交问题](问题反馈链接)
 
 ---
@@ -231,8 +231,8 @@ plt.show()
 | RDKit | 分子分析 | [文档](https://www.rdkit.org/) |
 
 ### 参考文献
-1. Trott O, Olson AJ. AutoDock Vina: [...] *J Comput Chem*. 2010.
-2. 本工作站开发论文: DOI:xxxx (待补充)
+1. Eberhardt J, Santos-Martins D, Tillack AF, Forli S. AutoDock Vina 1.2.0: New Docking Methods, Expanded Force Field, and Python Bindings. J Chem Inf Model. 2021 Aug 23;61(8):3891-3898. doi: [10.1021/acs.jcim.1c00203](https://doi.org/10.1021/acs.jcim.1c00203). Epub 2021 Jul 19. PMID: 34278794; PMCID: [PMC10683950](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10683950).
+2. 本工作站开发论文: DOI: (待发表)
 
 ---
 
